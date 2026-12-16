@@ -1,0 +1,75 @@
+@use '../helpers' as *;
+
+.work {
+  padding-bottom: fluid(100, 50);
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: fluid(50, 20);
+    opacity: 0;
+    animation: visible-work linear forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 60%;
+
+    @keyframes visible-work {
+      to {
+        opacity: 1;
+      }
+    }
+
+    @include tablet {
+      max-width: rem(610);
+    }
+
+    &-wrapper {
+      width: 100vw;
+      margin-left: calc((100% - 100vw) / 2);
+
+      scroll-padding-left: max(calc((100vw - rem(1240)) / 2), rem(16));
+      padding-left: calc((100vw - 100%) / 2);
+
+      padding-right: calc((100vw - 100%) / 2 + 40%);
+
+      overflow-x: auto;
+      overflow-y: hidden;
+
+      scrollbar-width: none;
+      scroll-behavior: smooth;
+      scroll-snap-type: x mandatory;
+
+      @include tablet {
+        scroll-padding-left: max(calc((100vw - rem(578)) / 2), rem(16));
+      }
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &-slider {
+      display: flex;
+      width: max-content;
+      column-gap: fluid(80, 20);
+      user-select: none;
+
+      @include mobile {
+        column-gap: rem(16);
+      }
+    }
+
+    &-image {
+      flex: 0 0 auto;
+      width: fluid(480, 240);
+      object-fit: cover;
+      scroll-snap-align: start;
+    }
+
+    &-slider-indicators {
+      display: flex;
+      align-items: center;
+      column-gap: rem(12);
+      width: fit-content;
+    }
+  }
+}

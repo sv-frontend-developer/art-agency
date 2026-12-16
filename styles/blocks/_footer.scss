@@ -1,0 +1,123 @@
+@use '../helpers' as *;
+
+.footer {
+  border-top: var(--border);
+
+  &__body {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: rem(40);
+    padding-block: rem(30);
+
+    @include tablet {
+      flex-direction: column;
+      row-gap: rem(20);
+      align-items: start;
+    }
+  }
+
+  &__menu {
+    width: 100%;
+    max-width: rem(950);
+
+    &-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: rem(10);
+      grid-template-areas:
+        "about services location touch"
+        "journal work location touch"
+      ;
+
+      @include mobile {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+          "about location"
+          "journal location"
+          "services touch"
+          "work touch"
+        ;
+      }
+    }
+
+    &-item {
+      &:first-child {
+        grid-area: about;
+      }
+
+      &:nth-child(2) {
+        grid-area: services;
+      }
+
+      &:nth-child(3) {
+        grid-area: journal;
+      }
+      
+      &:nth-child(4) {
+        grid-area: work;
+      }
+
+      &-custom {
+        grid-area: location;
+        display: flex;
+        align-items: flex-start;
+        align-self: center;
+        column-gap: rem(16);
+
+        @include mobile-s {
+          align-self: flex-start;
+        }
+
+        svg {
+          flex-shrink: 0;
+          margin-top: rem(6);
+          margin-left: rem(6);
+          transition-duration: var(--transition-duration);
+
+          @include mobile {
+            margin-left: 0;
+          }
+
+          &.is-active {
+            fill: var(--color-accent)
+          }
+        }
+
+        a {
+          max-width: rem(190);
+
+          @include mobile-s {
+            font-size: rem(14);
+            line-height: 1.2;
+          }
+        }
+
+        &:has(a:hover) {
+          svg {
+            fill: var(--color-accent);
+          }
+        }
+      }
+
+      &:last-child {
+        grid-area: touch;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        text-transform: uppercase;
+
+        @include mobile {
+          justify-content: flex-start;
+
+          .button__with-solid-border {
+            width: 100%;
+            display: block;
+            text-align: center;
+          }
+        }
+      }
+    }
+  }
+}

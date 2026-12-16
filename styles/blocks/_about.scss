@@ -1,0 +1,127 @@
+@use '../helpers' as *;
+
+.about {
+  padding-block: fluid(100, 50);
+  position: relative;
+  z-index: 50;
+
+  &::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2rem 6rem 10rem var(--color-dark);
+    z-index: 0;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: fluid(100, 50);
+    position: relative;
+    z-index: 50;
+
+    @include tablet {
+      max-width: rem(610);
+    }
+  }
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: rem(50);
+    opacity: 0;
+    translate: -40% 0;
+    animation: visible-about linear forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+    @keyframes visible-about {
+      to {
+        opacity: 1;
+        translate: 0;
+      }
+    }
+
+    @include tablet {
+      flex-direction: column;
+      align-items: center;
+      gap: rem(20);
+    }
+
+    &-text {
+      width: 100%;
+      max-width: rem(570);
+      display: flex;
+      flex-direction: column;
+
+      @include tablet {
+        max-width: rem(610);
+      }
+    }
+  }
+
+  &__title {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    padding-bottom: fluid(20,  10);
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      translate: 120%;
+      width: rem(50);
+      height: rem(2);
+      background-color: var(--color-gray);
+    }
+  }
+
+  &__subtitle, &__paragraph {
+    padding-bottom: fluid(30, 20);
+  }
+
+  &__subtitle {
+    text-transform: capitalize;
+  }
+
+  &__image-wrapper {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: hsl(0, 0%, 19%, 0.9);
+      background-image: url('../../images/about/image-1.png');
+      background-blend-mode: multiply;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      z-index: 0;
+
+      @include tablet {
+        width: 0;
+      }
+    }
+  }
+
+  &__image {
+    width: rem(610);
+    display: block;
+    position: relative;
+    translate: rem(-26) rem(-26);
+    z-index: 10;
+
+    @include tablet {
+      translate: 0;
+    }
+  }
+}

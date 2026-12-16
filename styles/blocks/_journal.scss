@@ -1,0 +1,113 @@
+@use '../helpers' as *;
+
+.journal {
+  padding-bottom: fluid(100, 50);
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: fluid(50, 20);
+
+    @include tablet {
+      max-width: rem(610);
+    }
+  }
+
+  &__title {
+    opacity: 0;
+    animation: visible-journal-title linear forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 70%;
+
+    @keyframes visible-journal-title {
+      to {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: rem(40);
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__item{
+    display: flex;
+    flex-direction: column;
+
+    &-title {
+      padding-bottom: fluid(14, 10);
+    }
+
+    &-description {
+      padding-bottom: fluid(30, 20);
+      flex-grow: 1;
+    }
+
+    &:first-child { 
+      opacity: 0;
+      translate: 0 20%;
+      animation: visible-journal-item-first linear forwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+
+      @keyframes visible-journal-item-first {
+        to {
+          opacity: 1;
+          translate: 0 0;
+        }
+      }
+    }
+
+    &:nth-child(2) { 
+      opacity: 0;
+      translate: 0 40%;
+      animation: visible-journal-item-second linear forwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+
+      @keyframes visible-journal-item-second {
+        to {
+          opacity: 1;
+          translate: 0 0;
+        }
+      }
+    }
+
+    &:last-child { 
+      opacity: 0;
+      translate: 0 50%;
+      animation: visible-journal-item-third linear forwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+
+      @keyframes visible-journal-item-third {
+        to {
+          opacity: 1;
+          translate: 0 0;
+        }
+      }
+    }
+  }
+
+  &__link {
+    width: fit-content;
+    display: flex;
+    column-gap: rem(10);
+
+    @include hover {
+      .button__with-underline-and-arrow-right::after {
+        background-color: var(--color-accent);
+      }
+    }
+  }
+}

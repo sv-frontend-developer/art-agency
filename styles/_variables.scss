@@ -1,0 +1,22 @@
+@use 'helpers' as *;
+
+:root {
+  --color-light: #FFFFFF;
+
+  --color-dark: #1C1C1C;
+
+  --color-gray: #A4A4A4;
+
+  --color-accent: #ffe66b ;
+  --color-red: #FF5500;
+
+  --border: #{rem(1)} solid var(--color-light);
+
+  --font-family-base: 'Poppins', sans-serif;
+  --font-family-accent: 'ABeeZee', sans-serif;
+
+  --container-width: #{rem(1240)};
+  --container-padding-x: #{rem(16)};
+
+  --transition-duration: 0.3s;
+}

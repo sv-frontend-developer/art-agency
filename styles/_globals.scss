@@ -1,0 +1,120 @@
+@use 'helpers' as *;
+
+html {
+  scrollbar-width: auto;
+  scrollbar-color: var(--color-light) var(--color-dark);
+  overflow-x: hidden;
+
+  &.is-lock {
+    overflow-y: hidden;
+  }
+}
+
+body {
+  @include fluid-text(22, 16);
+
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-family-base);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  color: var(--color-light);
+  background-color: var(--color-dark);
+}
+
+main {
+  flex-grow: 1;
+}
+
+h1, .h1,
+h2, .h2,
+h3, .h3 {
+  color: var(--color-light);
+  font-weight: 400;
+}
+
+h1, .h1,
+h2, .h2 {
+  font-family: var(--font-family-accent);
+}
+
+h4, .h4{
+  color: var(--color-gray);
+}
+
+h1, .h1 {
+  @include fluid-text(68, 28);
+
+  line-height: 1.2;
+}
+
+h2, .h2 {
+  @include fluid-text(48, 24);
+
+  line-height: 1.3;
+}
+
+h3, .h3 {
+  @include fluid-text(28, 20);
+}
+
+h4, .h4 {
+  @include fluid-text(24, 20);
+}
+
+p {
+  --paragraphMarginBottom: #{rem(24)};
+}
+
+a,
+button,
+label,
+input,
+textarea,
+select,
+svg * {
+  transition-duration: var(--transition-duration);
+}
+
+a {
+  color: inherit;
+
+  @include fluid-text(18, 16);
+
+  @include hover {
+    color: var(--color-accent);
+  }
+
+  &:focus {
+    color: var(--color-accent);
+  }
+
+  &[class] {
+    text-decoration: none;
+  }
+}
+
+button {
+  background-color: transparent;
+  border: none;
+}
+
+:focus-visible {
+  outline: rem(2) dashed var(--color-light);
+  outline-offset: rem(4);
+  transition-duration: 0s !important;
+}
+
+// a,
+// button {
+//   &[aria-label] {
+//     position: relative;
+
+//     &::before {
+//       @include abs-center;
+//       @include square(rem(44));
+
+//       content: '';
+//     }
+//   }
+// }

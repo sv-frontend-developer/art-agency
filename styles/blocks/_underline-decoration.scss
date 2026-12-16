@@ -1,0 +1,33 @@
+@use '../helpers' as *;
+
+.underline {
+  &__decoration {
+    position: relative;
+
+    &:after {
+      content: '';
+      position: absolute;
+      bottom: 10%;
+      left: 0;
+      width: 100%;
+      height: rem(2);
+      background-color: var(--color-light);
+    }
+    
+    &-p {
+      position: relative;
+      font-style: italic;
+      text-transform: capitalize;
+
+      &:after {
+        content: '';
+        position: absolute;
+        bottom: 10%;
+        left: 0;
+        width: 100%;
+        height: rem(2);
+        background-color: var(--color-light);
+      }
+    }
+  }
+}

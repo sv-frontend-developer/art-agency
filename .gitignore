@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Parcel cache
+.parcel-cache/
+
+# Source maps
+*.css.map
+
+# Logs
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

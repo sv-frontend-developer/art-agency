@@ -1,0 +1,73 @@
+@use '../helpers' as *;
+
+.header{
+  padding-block: fluid(24, 14);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: rem(1) solid transparent;
+
+  animation-name: acrolling-header;
+  animation-fill-mode: both;
+  animation-timeline: scroll();
+  animation-range: rem(150) rem(250);
+
+  @keyframes acrolling-header {
+    to { 
+      border-bottom: var(--border);
+      background-color: var(--color-dark);
+    }
+  }
+
+  &__body {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    opacity: 0;
+
+    animation: visible-header 0.5s ease-in forwards;
+
+    @keyframes visible-header {
+      to {
+        opacity: 1;
+      }
+    }
+  }
+
+  &__overlay {
+    @include mobile-above {
+      display: contents;
+    }
+
+    @include mobile {
+      position: fixed;
+      inset: 0;
+      padding-block: rem(80);
+      background-color: var(--color-dark);
+      transition-duration: var(--transition-duration);
+
+      &:not(.is-active) {
+        @include hide;
+
+        scale: 0.5;
+      }
+    }
+  }
+
+  &__menu {
+    &-list {
+      display: flex;
+      align-items: center;
+      gap: fluid(40, 20);
+
+      @include mobile {
+        flex-direction: column;
+      }
+    }
+
+    &-link {
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+  }
+}

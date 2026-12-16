@@ -1,0 +1,28 @@
+@use '../helpers' as *;
+
+.services {
+  &__slider-item {
+    display: flex;
+    flex-direction: column;
+    row-gap: fluid(20, 14);
+
+    &-title {
+      padding-left: rem(60);
+      padding-bottom: 0;
+
+      &::after {
+        left: 0;
+        translate: 0;
+      }
+    }
+
+    &-description {
+      font-weight: 600;
+    }
+  }
+
+  &__image {
+    width: fluid(430, 215);
+    flex-grow: 1;
+  }
+}

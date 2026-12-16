@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title>Art Agency</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script src="./scripts/main.js" type="module"></script>
+  </head>
+  <body>
+    <header class="header" data-js-header>
+      <div class="header__body container">
+        <a class="header__logo logo" href="#hero" aria-label="Home" title="Home">
+          <img class="logo-image" src="./images/logo.svg" alt="" width="144" height="44" />
+        </a>
+        <div class="header__overlay" data-js-header-overlay>
+          <nav class="header__menu">
+            <ul class="header__menu-list">
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="#about" aria-label="About" title="About" data-js-header-link>About</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="#journal" aria-label="Journal" title="Journal" data-js-header-link>Journal</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="#services" aria-label="Services" title="Services" data-js-header-link>Services</a>
+              </li>
+              <li class="header__menu-item">
+                <a class="header__menu-link" href="#work" aria-label="Our work" title="Our work" data-js-header-link>Our work</a>
+              </li>
+              <li class="header__menu-item">
+                <a
+                  class="header__menu-link button__with-solid-border"
+                  href="#address"
+                  aria-label="Contact us"
+                  title="Contact us"
+                  data-js-contact-btn data-js-header-link
+                  >Contact us</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <button
+          class="header__burger-button burger-button visible-mobile"
+          type="button"
+          aria-label="Open menu"
+          title="Open menu"
+          data-js-header-burger-button>
+          <span class="burger-button__line"></span>
+          <span class="burger-button__line"></span>
+          <span class="burger-button__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__body container">
+          <h1 class="hero__title">Passionate about Design <span class="underline__decoration">Interior.</span></h1>
+          <p class="hero__paragraph">Industrial style interior for a young married couple.</p>
+          <a class="hero__link button__with-underline" href="#work" aria-label="Discover more" title="Discover more"
+            >Discover more</a
+          >
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about__body container">
+          <div class="about__inner">
+            <div class="about__inner-text">
+              <h2 class="about__title h4">About</h2>
+              <h3 class="about__subtitle h2">
+                Ambitious designs for <span class="underline__decoration">Interior project.</span>
+              </h3>
+              <p class="about__paragraph">
+                <span class="underline__decoration-p">Furniture optimal</span> stands out among property agencies, and
+                offers a wide range of creative and strategic services for brands, companies, foundations and other
+                remarkable organizations.
+              </p>
+            </div>
+            <div class="about__image-wrapper">
+              <img
+                class="about__image"
+                src="./images/about/image-1.png"
+                alt="Interior preview image"
+                width="610"
+                height="386"
+                loading="lazy" />
+            </div>
+          </div>
+          <div class="about__inner our-team">
+            <div class="about__inner-text">
+              <h2 class="about__title h4">Our Team</h2>
+              <h3 class="about__subtitle h2">
+                <span class="underline__decoration">We work</span> with the great team.
+              </h3>
+              <p class="about__paragraph">
+                <span class="underline__decoration-p">Furniture optimal</span> isn't just a team — it's a family. We all
+                share the same vision here: to push ideas all the way, without taking ourselves too seriously, and
+                overcoming challenges together.
+              </p>
+            </div>
+            <div class="about__image-wrapper">
+              <img
+                class="about__image"
+                src="./images/about/image-2.png"
+                alt="Our team at work"
+                width="564"
+                height="412"
+                loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal" id="journal">
+        <div class="journal__body container">
+          <h2 class="journal__title">We made <span class="underline__decoration">Journal.</span></h2>
+          <div class="journal__list">
+            <div class="journal__item">
+              <h3 class="journal__item-title">Aesthetic interior.</h3>
+              <p class="journal__item-description">
+                Great job for Aesthetic result. We all share the same vision here: to push ideas all the way.
+              </p>
+              <a class="journal__link" href="/" aria-label="Read more about aesthetic interior" title="Read more"
+                ><span class="button__with-underline-and-arrow-right">Read more</span>
+                <div class="arrow-right">
+                  <svg width="18" height="11" viewBox="0 0 18 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M0.75 5C0.75 5 10.5016 5 16.75 5"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="currentColor" />
+                    <path d="M11.75 0.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                    <path d="M11.75 9.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                  </svg></div
+              ></a>
+            </div>
+            <div class="journal__item">
+              <h3 class="journal__item-title">Family work.</h3>
+              <p class="journal__item-description">
+                Family Work. We all share the same vision here: to push ideas all the way.
+              </p>
+              <a class="journal__link" href="/" aria-label="Read more about aesthetic interior" title="Read more"
+                ><span class="button__with-underline-and-arrow-right">Read more</span>
+                <div class="arrow-right">
+                  <svg width="18" height="11" viewBox="0 0 18 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M0.75 5C0.75 5 10.5016 5 16.75 5"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="currentColor" />
+                    <path d="M11.75 0.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                    <path d="M11.75 9.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                  </svg></div
+              ></a>
+            </div>
+            <div class="journal__item">
+              <h3 class="journal__item-title">Consistent worker.</h3>
+              <p class="journal__item-description">
+                Great job for Consistent result. We all share the same vision here: to push ideas all the way.
+              </p>
+              <a class="journal__link" href="/" aria-label="Read more about aesthetic interior" title="Read more"
+                ><span class="button__with-underline-and-arrow-right">Read more</span>
+                <div class="arrow-right">
+                  <svg width="18" height="11" viewBox="0 0 18 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M0.75 5C0.75 5 10.5016 5 16.75 5"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke="currentColor" />
+                    <path d="M11.75 0.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                    <path d="M11.75 9.75L16.75 5" stroke-width="1.5" stroke-linecap="round" stroke="currentColor" />
+                  </svg></div
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work" id="work" data-js-work>
+        <div class="work__body container">
+          <h2 class="work__body-title">Our <span class="underline__decoration">work</span></h2>
+          <div class="work__body-wrapper" data-js-slider>
+            <div class="work__body-slider">
+              <img
+                class="work__body-image"
+                src="./images/work/1.png"
+                alt="Design interior image"
+                width="480"
+                height="680"
+                loading="lazy"
+                data-js-slider-image />
+              <img
+                class="work__body-image"
+                src="./images/work/2.png"
+                alt="Design interior image"
+                width="480"
+                height="680"
+                loading="lazy"
+                data-js-slider-image />
+              <img
+                class="work__body-image"
+                src="./images/work/3.png"
+                alt="Design interior image"
+                width="480"
+                height="680"
+                loading="lazy"
+                data-js-slider-image />
+              <img
+                class="work__body-image"
+                src="./images/work/4.jpg"
+                alt="Design interior image"
+                width="480"
+                height="680"
+                loading="lazy"
+                data-js-slider-image />
+              <img
+                class="work__body-image"
+                src="./images/work/5.jpg"
+                alt="Design interior image"
+                width="480"
+                height="680"
+                loading="lazy"
+                data-js-slider-image />
+            </div>
+          </div>
+          <div class="work__body-slider-indicators">
+            <span class="slider-indicator-item is-active" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="work services" id="services" data-js-work>
+        <div class="work__body container">
+          <h2 class="work__body-title">Our <span class="underline__decoration">Services</span></h2>
+          <div class="work__body-wrapper" data-js-slider>
+            <div class="work__body-slider">
+              <div class="services__slider-item">
+                <img
+                  class="work__body-image services__image"
+                  src="./images/services/1.png"
+                  alt="Design interior image"
+                  width="430"
+                  height="324"
+                  loading="lazy"
+                  data-js-slider-image />
+                <h3 class="services__slider-item-title about__title h4">Design interior</h3>
+                <h4 class="services__slider-item-description h3">Library room design</h4>
+              </div>
+              <div class="services__slider-item">
+                <img
+                  class="work__body-image services__image"
+                  src="./images/services/2.png"
+                  alt="Design interior image"
+                  width="430"
+                  height="324"
+                  loading="lazy"
+                  data-js-slider-image />
+                <h3 class="services__slider-item-title about__title h4">Design interior</h3>
+                <h4 class="services__slider-item-description  h3">Rest room design</h4>
+              </div>
+              <div class="services__slider-item">
+                <img
+                  class="work__body-image services__image"
+                  src="./images/services/3.png"
+                  alt="Design interior image"
+                  width="430"
+                  height="324"
+                  loading="lazy"
+                  data-js-slider-image />
+                <h3 class="services__slider-item-title about__title h4">Design architecture</h3>
+                <h4 class="services__slider-item-description  h3">Building design</h4>
+              </div>
+              <div class="services__slider-item">
+                <img
+                  class="work__body-image services__image"
+                  src="./images/services/4.jpg"
+                  alt="Design interior image"
+                  width="430"
+                  height="324"
+                  loading="lazy"
+                  data-js-slider-image />
+                <h3 class="services__slider-item-title about__title h4">Design interior</h3>
+                <h4 class="services__slider-item-description h3">Rest room design</h4>
+              </div>
+              <div class="services__slider-item">
+                <img
+                  class="work__body-image services__image"
+                  src="./images/services/5.jpg"
+                  alt="Design interior image"
+                  width="430"
+                  height="324"
+                  loading="lazy"
+                  data-js-slider-image />
+                <h3 class="services__slider-item-title about__title h4">Design interior</h3>
+                <h4 class="services__slider-item-description h3">Hallway design</h4>
+              </div>
+            </div>
+          </div>
+          <div class="work__body-slider-indicators">
+            <span class="slider-indicator-item is-active" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+            <span class="slider-indicator-item" data-js-slider-indicator></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-js-footer>
+      <div class="footer__body container">
+        <a class="footer__logo logo" href="#hero" aria-label="Home" title="Home">
+          <img class="logo-image" src="./images/logo-footer.svg" alt="" width="155" height="44" />
+        </a>
+        <nav class="footer__menu">
+          <ul class="footer__menu-list">
+            <li class="footer__menu-item">
+              <a class="footer__menu-link" href="#about" aria-label="About" title="About">About</a>
+            </li>
+            <li class="footer__menu-item">
+              <a class="footer__menu-link" href="#journal" aria-label="Journal" title="Journal">Journal</a>
+            </li>
+            <li class="footer__menu-item">
+              <a class="footer__menu-link" href="#services" aria-label="Services" title="Services">Services</a>
+            </li>
+            <li class="footer__menu-item">
+              <a class="footer__menu-link" href="#work" aria-label="Our work" title="Our work">Our work</a>
+            </li>
+            <li class="footer__menu-item-custom" id="address">
+              <svg width="19" height="23" viewBox="0 0 19 23" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-js-location-icon>
+                <path
+                  d="M9.02051 0C14.002 0.000229862 18.04 4.039 18.04 9.02051C18.0398 15.5721 11.5626 21.1982 9.58594 22.7627C9.25089 23.0279 8.78915 23.0279 8.4541 22.7627C6.47734 21.1982 0.000280332 15.572 0 9.02051C0 4.03885 4.03885 0 9.02051 0ZM9.02051 5.1543C6.88551 5.1543 5.1543 6.88551 5.1543 9.02051C5.15456 11.1553 6.88568 12.8857 9.02051 12.8857C11.1551 12.8855 12.8855 11.1551 12.8857 9.02051C12.8857 6.88568 11.1553 5.15456 9.02051 5.1543Z" />
+              </svg>
+              <a class="footer__menu-link" href="/" aria-label="Location" title="Location" data-js-address
+                >Boulevard Audent 18 6000 Charleroi Belgique</a
+              >
+            </li>
+            <li class="footer__menu-item">
+              <a
+                class="footer__menu-link button__with-solid-border"
+                href="#about"
+                aria-label="Get in touch"
+                title="Get in touch"
+                >Get in touch</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./scripts/main.js" type="module"></script>
+  </body>
+</html>
