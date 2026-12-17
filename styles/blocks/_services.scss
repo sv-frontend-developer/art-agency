@@ -7,12 +7,13 @@
     row-gap: fluid(20, 14);
 
     &-title {
-      padding-left: rem(60);
+      padding-left: fluid(60, 40);
       padding-bottom: 0;
 
       &::after {
         left: 0;
         translate: 0;
+        width: fluid(50, 30);
       }
     }
 
@@ -22,7 +23,7 @@
   }
 
   &__image {
-    width: fluid(430, 215);
+    width: fluid(430, 260);
     flex-grow: 1;
   }
 }

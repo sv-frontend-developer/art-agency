@@ -39,6 +39,11 @@
     animation-range: entry 0% cover 30%;
 
     @keyframes visible-about {
+      from {
+        opacity: 0;
+        translate: -40% 0;
+      }
+
       to {
         opacity: 1;
         translate: 0;

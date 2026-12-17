@@ -10,7 +10,7 @@
     opacity: 0;
     animation: visible-work linear forwards;
     animation-timeline: view();
-    animation-range: entry 0% cover 60%;
+    animation-range: entry 0% cover 40%;
 
     @keyframes visible-work {
       to {
@@ -63,6 +63,8 @@
       width: fluid(480, 240);
       object-fit: cover;
       scroll-snap-align: start;
+      transition-duration: var(--transition-duration);
+      cursor: pointer;
     }
 
     &-slider-indicators {

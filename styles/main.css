@@ -265,7 +265,10 @@ html {
   overflow-x: hidden;
 }
 html.is-lock {
-  overflow-y: hidden;
+  overflow: hidden;
+}
+html [id] {
+  scroll-margin-top: clamp(5rem, 4.1397058824rem + 3.5294117647vw, 6.875rem);
 }
 
 body {
@@ -333,6 +336,7 @@ svg * {
 
 a {
   color: inherit;
+  user-select: none;
   font-size: clamp(1rem, 0.9426470588rem + 0.2352941176vw, 1.125rem);
 }
 @media (any-hover: hover) {
@@ -424,6 +428,7 @@ button {
 .header__menu-link {
   text-transform: uppercase;
   font-weight: 400;
+  user-select: none;
 }
 
 .logo {
@@ -659,7 +664,7 @@ button {
   text-align: center;
   opacity: 0;
   translate: 0 -20%;
-  animation: visible-title 0.5s ease-in forwards 0.4s;
+  animation: visible-title 0.5s ease-in-out forwards 0.4s;
 }
 @keyframes visible-title {
   to {
@@ -679,7 +684,7 @@ button {
   text-align: center;
   opacity: 0;
   translate: 0 -40%;
-  animation: visible-paragraph 0.5s ease-in forwards 0.9s;
+  animation: visible-paragraph 0.5s ease-in-out forwards 0.9s;
 }
 @keyframes visible-paragraph {
   to {
@@ -692,7 +697,7 @@ button {
   font-weight: 600;
   opacity: 0;
   translate: 0 20%;
-  animation: visible-paragraph 0.5s ease-in forwards 1.4s;
+  animation: visible-paragraph 0.5s ease-in-out forwards 1.4s;
 }
 @keyframes visible-paragraph {
   to {
@@ -766,6 +771,10 @@ button {
   animation-range: entry 0% cover 30%;
 }
 @keyframes visible-about {
+  from {
+    opacity: 0;
+    translate: -40% 0;
+  }
   to {
     opacity: 1;
     translate: 0;
@@ -856,6 +865,10 @@ button {
   animation-range: entry 0% cover 30%;
 }
 @keyframes visible-our-team {
+  from {
+    opacity: 0;
+    translate: 40% 0;
+  }
   to {
     opacity: 1;
     translate: 0;
@@ -994,7 +1007,7 @@ button {
   opacity: 0;
   animation: visible-work linear forwards;
   animation-timeline: view();
-  animation-range: entry 0% cover 60%;
+  animation-range: entry 0% cover 40%;
 }
 @keyframes visible-work {
   to {
@@ -1042,6 +1055,8 @@ button {
   width: clamp(15rem, 8.1176470588rem + 28.2352941176vw, 30rem);
   object-fit: cover;
   scroll-snap-align: start;
+  transition-duration: var(--transition-duration);
+  cursor: pointer;
 }
 .work__body-slider-indicators {
   display: flex;
@@ -1083,19 +1098,94 @@ button {
   row-gap: clamp(0.875rem, 0.7029411765rem + 0.7058823529vw, 1.25rem);
 }
 .services__slider-item-title {
-  padding-left: 3.75rem;
+  padding-left: clamp(2.5rem, 1.9264705882rem + 2.3529411765vw, 3.75rem);
   padding-bottom: 0;
 }
 .services__slider-item-title::after {
   left: 0;
   translate: 0;
+  width: clamp(1.875rem, 1.3014705882rem + 2.3529411765vw, 3.125rem);
 }
 .services__slider-item-description {
   font-weight: 600;
 }
 .services__image {
-  width: clamp(13.4375rem, 7.2720588235rem + 25.2941176471vw, 26.875rem);
+  width: clamp(16.25rem, 11.375rem + 20vw, 26.875rem);
   flex-grow: 1;
+}
+
+.image-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  animation-name: image-over-visible;
+  animation-duration: 1s;
+}
+@keyframes image-over-visible {
+  from {
+    opacity: 0;
+    visibility: hidden;
+  }
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+@media (width <= 47.99875rem) {
+  .image-over {
+    width: 80%;
+    object-fit: cover;
+  }
+}
+
+.new-over-block {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 200;
+  background-color: var(--color-dark);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.cross {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  width: 2.125rem;
+  height: 2.125rem;
+  transform-origin: center;
+  z-index: 200;
+  opacity: 0;
+  visibility: hidden;
+  transition-duration: var(--transition-duration);
+  pointer-events: none;
+  cursor: pointer;
+}
+.cross::after, .cross::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50%;
+  width: 100%;
+  height: 0.125rem;
+  background-color: var(--color-light);
+  border-radius: 0.25rem;
+  rotate: 45deg;
+}
+.cross::before {
+  rotate: -45deg;
+}
+
+.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
 }
 
 /*# sourceMappingURL=main.css.map */

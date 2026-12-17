@@ -37,7 +37,7 @@
     opacity: 0;
     translate: 0 -20%;
 
-    animation: visible-title 0.5s ease-in forwards 0.4s;
+    animation: visible-title 0.5s ease-in-out forwards 0.4s;
 
     @keyframes visible-title {
       to {
@@ -62,7 +62,7 @@
     opacity: 0;
     translate: 0 -40%;
 
-    animation: visible-paragraph 0.5s ease-in forwards 0.9s;
+    animation: visible-paragraph 0.5s ease-in-out forwards 0.9s;
 
     @keyframes visible-paragraph {
       to {
@@ -78,7 +78,7 @@
     opacity: 0;
     translate: 0 20%;
 
-    animation: visible-paragraph 0.5s ease-in forwards 1.4s;
+    animation: visible-paragraph 0.5s ease-in-out forwards 1.4s;
 
     @keyframes visible-paragraph {
       to {

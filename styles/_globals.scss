@@ -6,7 +6,11 @@ html {
   overflow-x: hidden;
 
   &.is-lock {
-    overflow-y: hidden;
+    overflow: hidden;
+  }
+
+  [id] {
+    scroll-margin-top: fluid(110, 80);
   }
 }
 
@@ -78,6 +82,7 @@ svg * {
 
 a {
   color: inherit;
+  user-select: none;
 
   @include fluid-text(18, 16);
 
@@ -104,17 +109,3 @@ button {
   outline-offset: rem(4);
   transition-duration: 0s !important;
 }
-
-// a,
-// button {
-//   &[aria-label] {
-//     position: relative;
-
-//     &::before {
-//       @include abs-center;
-//       @include square(rem(44));
-
-//       content: '';
-//     }
-//   }
-// }
